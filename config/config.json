@@ -1,0 +1,25 @@
+{
+  "browser": {
+    "debuggingPort": 9222,
+    "timeout": 10000
+  },
+  "sourceTabs": {
+    "urlPatterns": [
+      "https://example.com/torrents/*",
+      "https://another-site.com/download/*"
+    ],
+    "copyButtonSelector": "button.copy-magnet",
+    "description": "Tabs containing magnet link copy buttons"
+  },
+  "deluge": {
+    "enabled": true,
+    "checkDuplicates": true
+  },
+  "cache": {
+    "path": "~/Downloads/magnets-cache.json"
+  },
+  "options": {
+    "continueOnError": true,
+    "delayBetweenLinks": 1000
+  }
+}
