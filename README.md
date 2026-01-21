@@ -333,6 +333,3 @@ npm run dev
 
 ISC
 
-## Contributing
-
-Feel free to submit issues and pull requests!
